@@ -1,6 +1,6 @@
 Driver bật lên chỉ lên đèn Power không lên Ready thì cắm dây DB9 vào TP port (cổng gắn Teching pedance) Chưa biết dùng parameter nào.
 /////////////////
-chanel cua SSEL la nhu duoi. Port 0 nhe
+chanel cua SSEL la nhu duoi. Port 0 nhe Gặp lỗi Illegal use of serial port -> Chuyển parameter IO.90 thành 0
 ![image](https://github.com/Dinhhus/IAI-SSEL/assets/87411014/0dc49ba8-1df8-4279-87d5-09156c099270)
 
 Mở lên bị lỗi 24V không thấy ở IO Port (thông thường) -> Chuyển 10 về 
