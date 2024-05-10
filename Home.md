@@ -1,4 +1,11 @@
+ASEL:  Phần mềm kết nối với máy tính không mở được bằng port TP (USB vẫn mở được) Thì chuyển IO.90 thành 2 (IAI protocal B (slave)
+
+![image](https://github.com/Dinhhus/IAI-SSEL/assets/87411014/dc0bf774-e39b-455a-8f72-a91fc0aef70b)
+
+\\\\\\\\\\\\\\\\\\\\\\\\\\\\\
+
 Driver bật lên chỉ lên đèn Power không lên Ready thì cắm dây DB9 vào TP port (cổng gắn Teching pedance) Chưa biết dùng parameter nào.
+
 /////////////////
 chanel cua SSEL la nhu duoi. Port 0 nhe Gặp lỗi Illegal use of serial port -> Chuyển parameter IO.90 thành 0
 ![image](https://github.com/Dinhhus/IAI-SSEL/assets/87411014/0dc49ba8-1df8-4279-87d5-09156c099270)
