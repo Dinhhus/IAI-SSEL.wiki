@@ -5,3 +5,6 @@ Ví dụ truyền thông RS232 XSEL
 
 ![image](https://github.com/Dinhhus/IAI-SSEL/assets/87411014/a7092600-97da-41e3-8dd4-5bb90e95dd06)
 
+IO Port
+
+![image](https://github.com/Dinhhus/IAI-SSEL/assets/87411014/7dde801f-157e-4895-af2c-3ce63ff4a2d4)
